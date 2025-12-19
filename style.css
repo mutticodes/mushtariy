@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+table{
+    width: 300px;
+    margin-right: 40px;
+
+}
+th{
+    background-color: #4CAF50;
+    color: #fff;
+    font-size: 1rem;
+    padding: 15px 20px;
+    border-radius: 5px 5px 0 0;
+}
+td{
+    padding: 15px 25px;
+    font-size: 1rem;
+    border-bottom: 1px solid #ddd;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+tr:hover{
+    background-color: #ffedc2;
+
+}
+tr:last-child td{
+    border-bottom: none;
+}
+.fruit-display{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#fruit-image{
+    width: 1000px;
+    height: 650px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+    margin-bottom: 20px;
+}
+#fruit-image:hover{
+    scale: 1.05;
+}
+#fruit-price{
+    background-color: aquamarine;
+    color: #333;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1.2rem;
+
+}
+#fruit-price:hover{
+    background-color: #4CAF50;
+    cursor: pointer;
+}

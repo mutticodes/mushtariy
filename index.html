@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <table>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+            </tr>
+            <tr onclick="displayFruit('./anjir.jpg', '5000 som')">
+                <td>1</td>
+                <td>Anjir</td>
+            </tr>
+            <tr onclick="displayFruit('./banan.webp', '25000 som')">
+                <td>2</td>
+                <td>Banan</td>
+            </tr>
+            <tr onclick="displayFruit('./gilos.jpg', '55000som')">
+                <td>3</td>
+                <td>Gilos</td>
+            </tr>
+            <tr onclick="displayFruit('./nok.jpg', '5000som')">
+                <td>4</td>
+                <td>Nok</td>
+            </tr>
+            <tr onclick="displayFruit('./olma.jpg', '5000som')">
+            <td>5</td>
+            <td>Olma</td>
+            </tr>
+            <tr onclick="displayFruit('./shaftoli1.jpg', '5000som')">
+                <td>
+                    6
+                </td>
+                <td>Shaftoli</td>
+            </tr>
+            <tr onclick="displayFruit('./qulupnay.jpg', '5000som')">
+                <td>7</td>
+                <td>Qulupnay</td>
+            </tr>
+            <tr onclick="displayFruit('./mandarin.jpg', '5000som')">
+                <td>8</td>
+                <td>Mandarin</td>
+            </tr>
+            <tr onclick="displayFruit('./uzum.jpg', '5000som')">
+                <td>9</td>
+                <td>Uzum</td>
+            </tr>
+            <tr onclick="displayFruit('behi.jpg', '5000som')">
+                <td>10</td>
+                <td>Behi</td>
+            </tr>
+        </table>
+        <div class="fruit-display">
+            <img src="./anjir.jpg" alt="" id="fruit-image">
+            <div class="fruit-price">Narxi:5000 so'm</div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
